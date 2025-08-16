@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login - Spotify</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="auth-body">
+  <div class="auth-container">
+    <img src="logo.png" alt="Spotify Logo" class="logo" />
+    <h2>Log in to Spotify</h2>
+    
+    <!-- 🛠️ Add an ID to the form -->
+    <form id="loginForm" class="auth-form">
+      <input type="email" placeholder="Email address" required />
+      <input type="password" placeholder="Password" required />
+      <button type="submit">Log In</button>
+      <p class="signup-link">Don't have an account? <a href="signup.html">Sign up for Spotify</a></p>
+    </form>
+  </div>
+
+  <script>
+    document.getElementById("loginForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+
+      // Save login state
+      localStorage.setItem("loggedIn", "true");
+
+      // Redirect to homepage
+      window.location.href = "homepage.html";
+    });
+  </script>
+  <script>
+    document.getElementById("signupForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+
+      // Save login state
+      localStorage.setItem("loggedIn", "true");
+
+      // Redirect to homepage
+      window.location.href = "homepage/homepage.html";
+    });
+  </script>
+  <script>
+    const form = document.querySelector("form");
+    form.addEventListener("submit", function (e) {
+      e.preventDefault(); // Stop form from actually submitting
+  
+      // ✅ Add form validation here if needed
+  
+      // Simulate successful signup
+      alert("Signed up successfully!");
+  
+      // Redirect to homepage
+      window.location.href = "homepage/homepage.html";
+    });
+  </script>
+</body>
+</html>

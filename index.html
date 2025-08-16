@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Spotify India - Music for Everyone</title>
+  <link rel="stylesheet" href="style.css" />
+
+
+</head>
+<body>
+  <header class="navbar">
+    <img src="logo.png" alt="Spotify Logo" class="logo" />
+    <nav>
+      <a href="premium.html">Premium</a>
+      <a href="support.html">Support</a>
+      <a href="download.html">Download</a>
+      <a href="signup.html">Sign Up</a>
+      <a href="login.html" class="login-btn">Log In</a>
+    
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Listening is Everything</h1>
+    <p>Millions of songs and podcasts. No credit card needed.</p>
+    <a href="signup.html" class="cta">Get Spotify Free</a>
+  
+    <!-- Keep the image as your custom wave -->
+    <img src="nn.svg" alt="wave" class="wave-svg" />
+  </section>
+  
+  
+
+  <section class="features">
+    <div class="feature-card">
+      <h2>Curated Playlists</h2>
+      <p>Top hits and handpicked music in Indian languages</p>
+    </div>
+    
+    <div class="feature-card">
+      <h2>Podcasts</h2>
+      <p>Follow trending voices and stories, all in one app</p>
+    </div>
+    <div class="feature-card">
+      <h2>Daily Mix</h2>
+      <p>Get personalized playlists based on your taste</p>
+    </div>
+  </section>
+
+  <section class="genres-tabs">
+    <h2>Browse by Genre</h2>
+    <div class="tabs">
+      <button class="tab active" onclick="switchTab('pop')">Pop</button>
+      <button class="tab" onclick="switchTab('bollywood')">Bollywood</button>
+      <button class="tab" onclick="switchTab('indie')">Indie</button>
+    </div>
+    <div id="genre-content">
+      <!-- Filled via JS -->
+    </div>
+  </section>
+
+  <section class="playlist-section">
+    <h2>Explore Top Playlists</h2>
+    <div class="playlist-grid">
+      <div class="playlist-card">
+        <img src="top-hit.jpg" alt="Playlist Cover" />
+        <h3>Top Hits India</h3>
+        <p>Latest trending songs updated daily.</p>
+      </div>
+      <div class="playlist-card">
+        <img src="bol.jpg" alt="Playlist Cover" />
+        <h3>Bollywood Chill</h3>
+        <p>Relaxing tracks for every moment.</p>
+      </div>
+      <div class="playlist-card">
+        <img src="pun-beat.jpg" alt="Playlist Cover" />
+        <h3>Punjabi Beats</h3>
+        <p>High energy Bhangra and more.</p>
+      </div>
+      <div class="playlist-card">
+        <img src="indie.jpg" alt="Playlist Cover" />
+        <h3>Indie Stars</h3>
+        <p>Discover the best of India’s indie scene.</p>
+      </div>
+      <div class="playlist-card">
+        <img src="work.jpg" alt="Playlist Cover" />
+        <h3>Workout Boost</h3>
+        <p>Pump-up tracks to fuel your energy.</p>
+      </div>
+    </div>
+  </section>
+
+ 
+
+  <section class="faq-section">
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq">
+      <button class="faq-question">What is Spotify?</button>
+      <div class="faq-answer">Spotify is a digital music service that gives you access to millions of songs and podcasts.</div>
+
+      <button class="faq-question">Is Spotify really free?</button>
+      <div class="faq-answer">Yes, you can listen to music with ads, or upgrade to Premium for no ads.</div>
+
+      <button class="faq-question">Can I download music?</button>
+      <div class="faq-answer">With Premium, you can download and listen offline anytime.</div>
+    </div>
+  </section>
+
+  <section class="mobile-app">
+    <h2>Get the App</h2>
+    <p>Download Spotify on your mobile or tablet. Enjoy music anywhere!</p>
+    <a href="https://open.spotify.com/download" class="cta">Download App</a>
+  </section>
+
+  <section class="pricing">
+    <h2>Choose Your Plan</h2>
+    <ul>
+      <li><strong>Free:</strong> Listen with ads</li>
+      <li><strong>Premium:</strong> Monthly/Annual Plans</li>
+      <li><strong>Family & Student:</strong> Discount pricing</li>
+    </ul>
+  </section>
+
+  <footer>
+    <div class="footer-links">
+      <a href="#">Instagram</a>
+      <a href="#">Twitter</a>
+      <a href="#">Privacy Policy</a>
+    </div>
+    <p>© 2025 Spotify India</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

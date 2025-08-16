@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Spotify Profile</title>
+  <link rel="stylesheet" href="profile.css" />
+  <script src="profile.js"></script>
+  <style>
+    body {
+      background-color: #121212;
+      color: white;
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    .profile-container {
+      padding: 40px;
+    }
+
+    .profile-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .profile-info {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .avatar {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    .profile-label {
+      text-transform: uppercase;
+      font-size: 0.8rem;
+      color: #b3b3b3;
+    }
+
+    .username {
+      font-size: 2rem;
+      margin: 5px 0;
+    }
+
+    .followers {
+      color: #b3b3b3;
+    }
+
+    .edit-btn {
+      padding: 8px 20px;
+      background: transparent;
+      border: 1px solid white;
+      color: white;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+
+    .profile-content {
+      margin-top: 40px;
+    }
+
+    h2 {
+      margin-bottom: 16px;
+    }
+
+    .playlists, .artists {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .playlist-card, .artist-card {
+      position: relative;
+      width: 160px;
+      background-color: #181818;
+      padding: 10px;
+      border-radius: 12px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      cursor: pointer;
+      overflow: hidden;
+    }
+
+    .playlist-card img,
+    .artist-card img {
+      width: 100%;
+      height: 160px;
+      border-radius: 8px;
+      object-fit: cover;
+    }
+
+    .playlist-card p,
+    .artist-card p {
+      margin-top: 10px;
+      font-weight: bold;
+      text-align: center;
+    }
+
+    .playlist-card:hover,
+    .artist-card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
+    }
+
+    .play-icon {
+      position: absolute;
+      bottom: 20px;
+      right: 20px;
+      background-color: #1db954;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+
+    .playlist-card:hover .play-icon,
+    .artist-card:hover .play-icon {
+      opacity: 1;
+    }
+
+    .play-icon img {
+      width: 18px;
+      height: 18px;
+    }
+  </style>
+</head>
+<body>
+  <div class="profile-container">
+    <header class="profile-header">
+      <div class="profile-info">
+        <img src="https://i.pinimg.com/736x/db/3a/62/db3a623acc8396fb285ec899ad01cd10.jpg" alt="User Avatar" class="avatar">
+        <div>
+          <p class="profile-label">Profile</p>
+          <h1 class="username">Nupur Bhoir</h1>
+          <p class="followers">148 Followers • 36 Following</p>
+        </div>
+      </div>
+      <button class="edit-btn">Edit Profile</button>
+    </header>
+
+    <main class="profile-content">
+      <h2>Public Playlists</h2>
+      <div class="playlists">
+        <div class="playlist-card">
+          <img src="https://i.pinimg.com/736x/ab/77/1e/ab771e21ccb327a21f660636bf4c1efd.jpg" alt="Playlist 1">
+          <div class="play-icon">
+            <img src="play.png" alt="Play" />
+          </div>
+          <p>Late night??</p>
+        </div>
+        <div class="playlist-card">
+          <img src="https://i.pinimg.com/736x/f6/55/72/f6557296fcb44ddb0a798ac8252fe46b.jpg" alt="Playlist 2">
+          <div class="play-icon">
+            <img src="play.png" alt="Play" />
+          </div>
+          <p>Light it Up</p>
+        </div>
+        <div class="playlist-card">
+          <img src="https://i.pinimg.com/736x/c1/9a/96/c19a9667056d1c63cdb28697abb8de56.jpg" alt="Playlist 3">
+          <div class="play-icon">
+            <img src="play.png" alt="Play" />
+          </div>
+          <p>Chillixxx</p>
+        </div>
+      </div>
+
+      <h2>Recently Played Artists</h2>
+      <div class="artists">
+        <div class="artist-card">
+          <img src="https://i.pinimg.com/736x/f2/5e/d3/f25ed3037adf82020715919fbfe25de6.jpg" alt="Arijit Singh">
+          <div class="play-icon">
+            <img src="play.png" alt="Play" />
+          </div>
+          <p>Arijit Singh</p>
+        </div>
+        <div class="artist-card">
+          <img src="https://i.pinimg.com/736x/de/b9/57/deb957f35b6df73ca1ab90d4fac0d27a.jpg" alt="The Weeknd">
+          <div class="play-icon">
+            <img src="play.png" alt="Play" />
+          </div>
+          <p>The Weeknd</p>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Spotify Clone - Dashboard</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="app">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="logo">Spotify</div>
+      <nav class="library">
+        <div class="lib-header">
+          <h2>Your Library</h2>
+          <button class="create-btn" id="createBtn">+ Create</button>
+        </div>
+
+        <!-- Create Popup -->
+        <div class="create-popup" id="popup">
+          <div class="popup-item">
+            <div class="icon">🎵</div>
+            <div class="text">
+              <strong>Playlist</strong>
+              <p>Build a playlist with songs, or episodes</p>
+            </div>
+          </div>
+          <div class="popup-item">
+            <div class="icon">👥</div>
+            <div class="text">
+              <strong>Blend</strong>
+              <p>Mix up your tastes with friends</p>
+            </div>
+          </div>
+          <div class="popup-item">
+            <div class="icon">📁</div>
+            <div class="text">
+              <strong>Folder</strong>
+              <p>Organize your playlists</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="filters">
+          <button><a href="music.html">Playlist</a></button>
+          <button><a href="aritist.html">Artist</a></button>
+        </div>
+        <div class="sidebar-playlist">
+          <input type="text" placeholder="Search..." />
+          <ul>
+            <li>💜 Liked Songs</li>
+            <li>Hindi</li>
+            <li>Light up light up</li>
+            <li>MixItUp??</li>
+            <li>Arijit Singh</li>
+            <li>Chillixxx</li>
+            <li>The Weeknd</li>
+            <li>Parampara Tandon</li>
+          </ul>
+        </div>
+        
+      </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <header class="main-header">
+        <input type="text" class="main-search" placeholder="What do you want to play?" />
+        <div class="user-actions">
+          <a href="profile.html" class="profile-circle">N</a>
+        </div>
+      </header>
+
+      <!-- Categories -->
+      <section class="categories">
+        <button class="active">All</button>
+        <button><a href="aritist.html">Artist</a></button>
+        <button><a href="music.html">Music</a></button>
+        <button><a href="podcast.html">Podcasts</a></button>
+      </section>
+
+      <!-- Recently Played -->
+      <section class="top-cards grid">
+        <div class="card" data-type="music">
+          <img src="https://i.pinimg.com/736x/c9/b3/84/c9b3842f8c555a720597b6934a2b4306.jpg" alt="Liked Songs" />
+          <p>Liked Songs</p>
+        </div>
+        <div class="card" data-type="music">
+          <img src="https://i.pinimg.com/736x/72/4f/76/724f76a233d4bb5d1510ff3fdc3e15cc.jpg" alt="Jhol" />
+          <p>Jhol</p>
+        </div>
+        <div class="card" data-type="music">
+          <img src="https://i.pinimg.com/736x/ae/da/d5/aedad583bd2397eb3f19875b1804c643.jpg" alt="Brown Munde" />
+          <p>Brown Munde</p>
+        </div>
+        <div class="card" data-type="music">
+          <img src="https://i.pinimg.com/736x/56/3b/1a/563b1ad773094ab0edd7da6e125f7c3e.jpg" alt="Arijit Singh Radio" />
+          <p>Arijit Singh Radio</p>
+        </div>
+        <div class="card" data-type="music">
+          <img src="https://i.pinimg.com/736x/1b/70/5a/1b705a666beeff6cedd933deff4d093c.jpg" alt="Espresso" />
+          <p>Espresso</p>
+        </div>
+        <div class="card" data-type="music">
+          <img src="https://i.pinimg.com/736x/95/e8/26/95e826b1b08a18c501221a36a6b1ca9d.jpg" alt="Maand" />
+          <p>Maand</p>
+        </div>
+        <div class="card" data-type="podcast">
+          <img src="https://i.pinimg.com/736x/81/b3/ef/81b3efda7b2132c525fb49adb129cd30.jpg" alt="Starboy" />
+          <p>Starboy</p>
+        </div>
+        <div class="card" data-type="podcast">
+          <img src="https://i.pinimg.com/736x/e1/71/2a/e1712a53d6088fd4b11b002d4d57b10c.jpg" alt="Podcast" />
+          <p>Podcast</p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Advertisement -->
+  <div class="spotify-ad" id="spotifyAd">
+    <div class="ad-header">
+      <span class="ad-label">Advertisement</span>
+      <button class="ad-close" onclick="closeAd()">×</button>
+    </div>
+    <div class="ad-body">
+      <img src="https://i.pinimg.com/736x/4d/99/c2/4d99c29c6b745807094964910973866d.jpg" alt="Ad Image" class="ad-image">
+      <div class="ad-content">
+        <h3>OnePlus 13s</h3>
+        <p class="ad-description">Sale is Live Now! From ₹49,999 incl. instant discount of ₹5,000.</p>
+        <a href="https://www.oneplus.in/oneplus-13s?utm_source=pinterest&utm_medium=cps&utm_campaign=pinterest_launch" class="buy-button" target="_blank">Buy now</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- External Styles -->
+  <link rel="stylesheet" href="ad.css">
+
+  <!-- Scripts -->
+  <script>
+    // Create Button Toggle
+    const createBtn = document.getElementById("createBtn");
+    const popup = document.getElementById("popup");
+
+    createBtn.addEventListener("click", () => {
+      popup.style.display = popup.style.display === "block" ? "none" : "block";
+    });
+
+    // Close popup if clicking outside
+    document.addEventListener("click", (e) => {
+      if (!createBtn.contains(e.target) && !popup.contains(e.target)) {
+        popup.style.display = "none";
+      }
+    });
+
+    // Ad Close Button
+    function closeAd() {
+      document.getElementById("spotifyAd").style.display = "none";
+    }
+  </script>
+
+  <!-- External JS -->
+  <script src="ad.js"></script>
+</body>
+</html>

@@ -1,0 +1,95 @@
+.spotify-ad {
+    background-color: #121212;
+    color: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    margin: 20px;
+    padding: 10px;
+    max-width: 100%;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.6);
+    font-family: sans-serif;
+    position: relative;
+  }
+  
+  .ad-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 4px 10px;
+  }
+  
+  .ad-label {
+    background-color: #000;
+    color: #fff;
+    font-size: 12px;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-weight: bold;
+  }
+  
+  .ad-close {
+    background: none;
+    border: none;
+    font-size: 20px;
+    color: #fff;
+    cursor: pointer;
+  }
+  
+  .ad-body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  
+  .ad-image {
+    width: 100%;
+    max-height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin: 10px 0;
+  }
+  
+  .ad-content h3 {
+    margin: 5px 0;
+    font-size: 20px;
+  }
+  
+  .ad-description {
+    font-size: 14px;
+    color: #ccc;
+    margin: 0 0 10px;
+  }
+  
+  .buy-button {
+    background-color: #fff;
+    color: #000;
+    padding: 8px 16px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+  }
+  
+  .buy-button:hover {
+    background-color: #1db954;
+    color: #fff;
+  }
+  
+  @media (min-width: 600px) {
+    .ad-body {
+      flex-direction: row;
+      text-align: left;
+    }
+  
+    .ad-image {
+      width: 50%;
+      max-height: 250px;
+    }
+  
+    .ad-content {
+      padding: 10px;
+      width: 50%;
+    }
+  }
+  

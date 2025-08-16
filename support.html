@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Support - Spotify</title>
+  <link rel="stylesheet" href="support.css" />
+</head>
+<body>
+  <header class="navbar">
+    <img src="logo.png" alt="Spotify Logo" class="logo" />
+    <nav class="nav-links" id="navLinks">
+        <a href="premium.html">Premium</a>
+        <a href="support.html">Support</a>
+        <a href="download.html">Download</a>
+        <a href="signup.html">Sign Up</a>
+        <a href="login.html" class="login-button">Log In</a>
+    </nav>
+    <button class="toggle-mode" onclick="toggleTheme()">🌙</button>
+    <button class="hamburger" onclick="toggleNavbar()">☰</button>
+  </header>
+
+  <main>
+    <h1 class="title">Popular Help Topics</h1>
+    <div class="support-container">
+      <div class="support-card">
+        <h3>Have a question or issue not listed above?</h3>
+        <textarea placeholder="Type your query here..." id="queryText"></textarea>
+        <button onclick="submitQuery()">Submit</button>
+      </div>
+
+      <div class="support-card">
+        <h3>Can’t log in?</h3>
+        <p>Recover your account or reset your password.</p>
+      </div>
+
+      <div class="support-card green">
+        <h3>Payment issues</h3>
+        <p>Update your payment method or fix payment failures.</p>
+      </div>
+
+      <div class="support-card">
+        <h3>Cancel Premium</h3>
+        <p>Steps to cancel your Premium subscription.</p>
+      </div>
+
+      <div class="support-card">
+        <h3>Streaming issues</h3>
+        <p>Fix music not playing or connectivity problems.</p>
+      </div>
+    </div>
+
+    <section class="faq-section">
+      <h2>FAQs</h2>
+      <div class="faq">
+        <button class="faq-question">How do I reset my password?</button>
+        <div class="faq-answer">Go to the login page and click “Forgot Password” to receive a reset link.</div>
+
+        <button class="faq-question">Why is my music not playing?</button>
+        <div class="faq-answer">Check your internet connection and try restarting the app.</div>
+
+        <button class="faq-question">How do I update my payment method?</button>
+        <div class="faq-answer">Go to Account > Payment and update your card or PayPal info.</div>
+      </div>
+    </section>
+  </main>
+
+  <script src="support.js"></script>
+</body>
+</html>

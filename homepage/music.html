@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Spotify - Music</title>
+  <link rel="stylesheet" href="music.css" />
+</head>
+<body>
+  <div class="container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h1 class="logo">Spotify</h1>
+      <nav>
+        <ul>
+          <li><a href="homepage.html">Home</a></li>
+          <li><a href="music.html" class="active">Music</a></li>
+          <li><a href="podcast.html">Podcasts</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- Main content -->
+    <main class="main-content">
+        <header class="main-header">
+          <input type="text" class="main-search" placeholder="What do you want to play?" />
+          <div class="user-actions">
+            <a href="profile.html" class="profile-circle">N</a>
+          </div>
+        </header>
+      <!-- Navbar -->
+      
+      <!-- Music Cards -->
+      <section class="music-grid">
+        <div class="music-card" onclick="loadSong('Paaro Lo-Fi Beats', 'Lo-Fi Beats', 'paro.mp3', 'parro.jpg')">
+          <img src="parro.jpg" alt="Paaro Lo-Fi Beats"/>
+          <h4>Paaro Lo-Fi Beats</h4>
+          <p> Aditiya</p>
+        </div>
+        <div class="music-card" onclick="loadSong('Tere Haawale', 'Arijit', 'tere.mp3', 'tere.jpg')">
+          <img src="tere.jpg" alt="Tere Haawale"/>
+          <h4>Tere Haawale</h4>
+          <p>Arijit Singh</p>
+        </div>
+        <div class="music-card" onclick="loadSong('Desi Swag', 'Raftaar', 'withyou.mp3', 'dilnu.jpg')">
+          <img src="dilnu.jpg" alt="Desi Swag"/>
+          <h4>With You</h4>
+          <p>AP Dhillion</p>
+        </div>
+      </section>
+
+      <!-- Music Player -->
+      <footer class="music-player">
+        <img id="track-cover" src="cover.jpg" alt="Cover"/>
+        <div class="track-info">
+          <strong id="track-title">Track Title</strong>
+          <p id="track-artist">Artist</p>
+        </div>
+        <button id="play-btn"><img src="play.png" alt="Play" id="play-icon" /></button>
+       
+        <input type="range" id="seek-bar" value="0" />
+        <audio id="audio"></audio>
+      </footer>
+    </div>
+  </div>
+
+  <script src="music.js"></script>
+</body>
+</html>

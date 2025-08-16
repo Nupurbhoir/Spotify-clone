@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Audio Test</title>
+</head>
+<body style="background:#121212; color:white; font-family:sans-serif; padding:2rem">
+
+  <h1>Test Podcast Playback</h1>
+
+  <button id="playSanjana">▶ Play Sanjana Podcast</button>
+  <button id="playGita">▶ Play Gita Podcast</button>
+
+  <audio id="audioPlayer" controls style="margin-top: 20px; width: 100%"></audio>
+
+  <script>
+    const audio = document.getElementById("audioPlayer");
+
+    document.getElementById("playSanjana").addEventListener("click", () => {
+      audio.src = "gita.mp3"; // Make sure this file exists
+      audio.load();
+      audio.play()
+        .then(() => console.log("Sanjana is playing"))
+        .catch(e => console.error("Error:", e));
+    });
+
+    document.getElementById("playGita").addEventListener("click", () => {
+      audio.src = "gita.mp3"; // Make sure this file exists
+      audio.load();
+      audio.play()
+        .then(() => console.log("Gita is playing"))
+        .catch(e => console.error("Error:", e));
+    });
+  </script>
+
+</body>
+</html>

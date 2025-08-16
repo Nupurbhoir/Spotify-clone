@@ -1,0 +1,133 @@
+/* Reset & Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: 'Helvetica Neue', sans-serif;
+  background: #121212;
+  color: #fff;
+  line-height: 1.6;
+}
+a {
+  color: #1db954;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: #000;
+}
+.logo {
+  height: 32px;
+}
+.navbar nav a {
+  margin-left: 1.5rem;
+  font-weight: 500;
+  color: #fff;
+}
+.navbar nav a.login-btn {
+  background: #fff;
+  color: #000;
+  padding: 0.4rem 1rem;
+  border-radius: 20px;
+}
+.navbar nav a.active {
+  border-bottom: 2px solid #1db954;
+}
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(135deg, #1db954, #1ed760);
+  color: #000;
+  padding: 4rem 2rem;
+  text-align: center;
+}
+.hero-content h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+.hero-content .cta-btn {
+  display: inline-block;
+  background: #000;
+  color: #fff;
+  padding: 0.75rem 2rem;
+  border-radius: 50px;
+  margin-top: 1.5rem;
+  font-weight: bold;
+}
+.note {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+}
+
+/* Plans Section */
+.plans {
+  padding: 4rem 2rem;
+  text-align: center;
+}
+.plans h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+.plan-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+.plan-card {
+  background: #282828;
+  padding: 2rem;
+  border-radius: 12px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.plan-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+.plan-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+.plan-card .price {
+  font-weight: bold;
+  color: #1db954;
+  margin-bottom: 1rem;
+}
+.plan-card ul {
+  list-style: none;
+  text-align: left;
+  margin-bottom: 1rem;
+}
+.plan-card ul li {
+  margin-bottom: 0.5rem;
+}
+.plan-btn {
+  display: inline-block;
+  padding: 0.5rem 1.5rem;
+  background: #1db954;
+  color: #000;
+  border-radius: 30px;
+  font-weight: bold;
+}
+.popular {
+  border: 2px solid #1db954;
+}
+
+/* Footer */
+footer {
+  background: #000;
+  color: #aaa;
+  text-align: center;
+  padding: 2rem;
+  font-size: 0.9rem;
+}

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Podcasts - Spotify Clone</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="podcast.css" />
+</head>
+<body>
+  <div class="app">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h2>Spotify</h2>
+      <nav>
+        <a href="homepage.html">Home</a>
+        <a href="podcast.html" class="active">Podcasts</a>
+      </nav>
+    </aside>
+<main class="main-content">
+        <header class="main-header">
+          <input type="text" class="main-search" placeholder="What do you want to play?" />
+          <div class="user-actions">
+            <a href="profile.html" class="profile-circle">N</a>
+          </div>
+        </header>
+    <!-- Main Content -->
+    <main class="main-content">
+      <h1>Popular Podcasts</h1>
+
+      <div class="podcast-grid">
+        <div class="podcast-card">
+          <img src="https://i.ytimg.com/vi/eHJnEHyyN1Y/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLB6WAjnhvPqLIg34YUWzJGZdV3sgw" alt="Podcast 1 Thumbnail">
+          <h3>6 Tips on Being a Successful Entrepreneur | John Mullins | TED</h3>
+          <p>Video • Moment of Silence<br>6 Jun • 15 min 2 sec</p>
+          <p class="desc">HELLO AND WELCOME BACK TO ANOTHER PODCAST...</p>
+          <button class="play-btn" data-src="john.mp3">▶ Play</button>
+        </div>
+
+        <div class="podcast-card">
+          <img src="https://i.pinimg.com/736x/0c/a5/20/0ca520f8c35432a58ef504bbc74999dc.jpg" alt="Bhagavad Gita Thumbnail">
+          <h3>Bhagavad Gita 1.1 - 1.8</h3>
+          <p>Episode • Bhagavad Gita (English)<br>Nov 2022 • 1 hr 8 min</p>
+          <p class="desc">In-depth explanation of Chapter 1, verses 1-8.</p>
+         <button class="play-btn" data-src="gita.mp3">▶ Play</button>
+        </div> 
+      </div>
+<!-- Custom Podcast Player -->
+<div class="custom-player" id="customPlayer">
+  <div class="player-controls">
+    <span id="currentTime">0:00</span>
+    <input type="range" id="progressBar" value="0" max="100">
+    <span id="totalDuration">0:00</span>
+  </div>
+  <div class="player-buttons">
+    <button id="shuffleBtn">🔀</button>
+    <button id="prevBtn">⏮</button>
+    <button id="playPauseBtn">⏸</button>
+    <button id="nextBtn">⏭</button>
+    <button id="loopBtn">🔁</button>
+  </div>
+</div>
+
+      <!-- Comments -->
+      <section class="comment-section">
+        <h2>Comments</h2>
+        <form id="commentForm">
+          <input type="text" id="commentInput" placeholder="Write a comment..." required />
+          <button type="submit">Post</button>
+        </form>
+        <ul id="commentList"></ul>
+      </section>
+
+      <!-- Audio Player -->
+      <audio id="audioPlayer" controls style="width: 100%; margin-top: 30px;"></audio>
+
+    </main>
+  </div>
+
+  <script>
+    // Handle podcast playback
+    const audio = document.getElementById("audioPlayer");
+
+    document.querySelectorAll(".play-btn").forEach(button => {
+      button.addEventListener("click", () => {
+        const src = button.getAttribute("data-src");
+        if (src) {
+          audio.src = src;
+          audio.load();
+          audio.play()
+            .then(() => console.log("Playing:", src))
+            .catch(err => {
+              console.error("Error playing audio:", err);
+              alert("Audio failed to play. Check browser or file permissions.");
+            });
+        }
+      });
+    });
+
+    // Handle comments (optional)
+    const commentForm = document.getElementById("commentForm");
+    const commentList = document.getElementById("commentList");
+
+    commentForm.addEventListener("submit", function (e) {
+      e.preventDefault();
+      const input = document.getElementById("commentInput");
+      const text = input.value.trim();
+      if (text) {
+        const li = document.createElement("li");
+        li.textContent = text;
+        commentList.appendChild(li);
+        input.value = "";
+      }
+    });
+  </script>
+  
+</body>
+</html>
